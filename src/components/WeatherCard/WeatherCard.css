@@ -1,0 +1,50 @@
+.weather-card {
+  max-width: 420px;
+  margin: auto;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.weather-icon {
+  width: 120px;
+  height: 120px;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.city-name {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.country {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.temperature {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.condition {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.row h6 {
+  font-weight: 600;
+}
+
+.row h5 {
+  font-size: 1.3rem;
+}
